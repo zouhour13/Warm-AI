@@ -47,5 +47,3 @@ pnpm dev
 - **Knowledge Search (RAG):** Upload documents (PDF/TXT) and query them with AI-powered grounding and citations.
 - **History:** Persistent chat and search history stored in PostgreSQL.
 
----
-*Built with ❤️ by Warm AI Team*
